@@ -4,6 +4,17 @@ All notable changes to the Marble Skill Taxonomy dataset are documented here.
 Dataset releases are versioned independently of the taxonomy `version` field
 (the underlying taxonomy is `v1`).
 
+## [Unreleased]
+
+### Added
+- **Interactive knowledge-graph explorer** (`docs/`) — a dependency-free radial
+  map of the full taxonomy (age radiates outward, subjects as sectors, domains
+  as wedges, prerequisite threads between). Search, subject/age/strength
+  filters, per-topic detail with prerequisite tracing and a topologically
+  sorted learning path, light + dark themes. GitHub Pages-ready.
+- `scripts/build-graph.mjs` — deterministic layout compiler that regenerates
+  `docs/graph-data.js` from `data/`.
+
 ## [1.0.0] — 2026-07-08
 
 Initial public release.
