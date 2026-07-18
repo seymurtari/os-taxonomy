@@ -1,0 +1,45 @@
+name: Deploy explorer to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      # Fails the run (before deploying) if docs/graph-data.js is stale
+      # relative to data/, or if the dataset itself is inconsistent.
+      - name: Verify dataset + generated layout
+        run: |
+          node scripts/validate.mjs
+          node scripts/build-graph.mjs
+          git diff --exit-code docs/graph-data.js
+
+      # enablement: true creates the Pages site on first run,
+      # so no manual Settings → Pages step is needed.
+      - uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+      - id: deployment
+        uses: actions/deploy-pages@v4
