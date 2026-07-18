@@ -10,6 +10,16 @@ An open, structured taxonomy of **what children learn** across the primary/eleme
 
 Every dot is a micro-topic, colored by subject; height is age; each thread is a prerequisite ([full-quality video](media/curriculum-viz.mp4)). Explore it interactively at [withmarble.com/curriculum](https://withmarble.com/curriculum) — tap any concept to trace everything a learner must master before it.
 
+### Explore it in this repo
+
+[`docs/`](docs/) contains a self-contained **knowledge-graph explorer** built from this dataset — a radial map where age radiates outward from the core, subjects form sectors, domains form wedges, and every thread is a prerequisite. Click any topic to dim the rest of the universe and trace its full ancestry (with a topologically-sorted learning path), search all 1,590 topics, filter by subject / age / link strength, and read each topic's description, mastery evidence, and curriculum standards in place.
+
+No build, no dependencies — serve the folder statically (`npx serve docs`) or enable GitHub Pages for `docs/`. Regenerate the layout from the data with:
+
+```bash
+node scripts/build-graph.mjs
+```
+
 
 ## What this is
 
