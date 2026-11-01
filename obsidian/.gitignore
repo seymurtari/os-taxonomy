@@ -1,0 +1,5 @@
+# Obsidian writes per-user state into .obsidian/; only the shipped presets are tracked.
+.obsidian/*
+!.obsidian/graph.json
+!.obsidian/types.json
+.trash/

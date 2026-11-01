@@ -20,6 +20,21 @@ No build, no dependencies — serve the folder statically (`npx serve docs`) or 
 node scripts/build-graph.mjs
 ```
 
+### Open it in Obsidian
+
+[`obsidian/`](obsidian/) is the whole dataset as an [Obsidian](https://obsidian.md) vault: one note per micro-topic (properties for subject, domain, age range, type, centrality; sections for mastery evidence, the assessment prompt, prerequisites and unlocks with the reason for each link, and aligned standards), plus hub notes for subjects, domains and curricula.
+
+In Obsidian choose **Open folder as vault** (vault switcher → *Manage vaults…*) and select the `obsidian/` folder. Then start from the *Marble Skill Taxonomy* note:
+
+- **Graph view** comes preset to show only topic notes, coloured by subject — the prerequisite graph.
+- **`Topics.base`** is a sortable, filterable table of every topic (Bases core plugin, Obsidian 1.9+).
+
+The vault is generated, so edits to it are overwritten. Regenerate it after any change to `data/` with:
+
+```bash
+node scripts/build-obsidian.mjs
+```
+
 
 ## What this is
 

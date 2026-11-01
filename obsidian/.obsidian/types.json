@@ -1,0 +1,26 @@
+{
+  "types": {
+    "aliases": "aliases",
+    "tags": "tags",
+    "id": "text",
+    "subject": "text",
+    "domain": "text",
+    "type": "text",
+    "age_start": "number",
+    "age_end": "number",
+    "centrality": "number",
+    "prerequisite_count": "number",
+    "unlock_count": "number",
+    "topic_count": "number",
+    "standards": "multitext",
+    "slug": "text",
+    "country": "text",
+    "version": "text",
+    "text_included": "checkbox",
+    "standard_count": "number",
+    "linked_standard_count": "number",
+    "dataset": "text",
+    "taxonomy_version": "text",
+    "exported": "text"
+  }
+}

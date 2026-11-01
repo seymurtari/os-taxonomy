@@ -14,6 +14,12 @@ Dataset releases are versioned independently of the taxonomy `version` field
   sorted learning path, light + dark themes. GitHub Pages-ready.
 - `scripts/build-graph.mjs` — deterministic layout compiler that regenerates
   `docs/graph-data.js` from `data/`.
+- **Obsidian vault** (`obsidian/`) — the dataset as linked Markdown notes: a
+  note per topic (properties, evidence, assessment prompt, prerequisites and
+  unlocks with reasons, aligned standards), hub notes per subject, domain and
+  curriculum, a `Topics.base` table, and a graph preset coloured by subject.
+- `scripts/build-obsidian.mjs` — deterministic generator that regenerates
+  `obsidian/` from `data/`.
 
 ## [1.0.0] — 2026-07-08
 

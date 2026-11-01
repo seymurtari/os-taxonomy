@@ -1,0 +1,79 @@
+{
+  "collapse-filter": false,
+  "search": "path:Topics/",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": true,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "path:\"Topics/Science/\"",
+      "color": {
+        "a": 1,
+        "rgb": 2783446
+      }
+    },
+    {
+      "query": "path:\"Topics/Mathematics/\"",
+      "color": {
+        "a": 1,
+        "rgb": 33536
+      }
+    },
+    {
+      "query": "path:\"Topics/English/\"",
+      "color": {
+        "a": 1,
+        "rgb": 15236004
+      }
+    },
+    {
+      "query": "path:\"Topics/History/\"",
+      "color": {
+        "a": 1,
+        "rgb": 15573248
+      }
+    },
+    {
+      "query": "path:\"Topics/Personal & Social Development/\"",
+      "color": {
+        "a": 1,
+        "rgb": 1814394
+      }
+    },
+    {
+      "query": "path:\"Topics/Life Skills/\"",
+      "color": {
+        "a": 1,
+        "rgb": 15427636
+      }
+    },
+    {
+      "query": "path:\"Topics/Computing/\"",
+      "color": {
+        "a": 1,
+        "rgb": 4864679
+      }
+    },
+    {
+      "query": "path:\"Topics/Learning to Learn/\"",
+      "color": {
+        "a": 1,
+        "rgb": 14895432
+      }
+    }
+  ],
+  "collapse-display": true,
+  "showArrow": false,
+  "textFadeMultiplier": -1,
+  "nodeSizeMultiplier": 1,
+  "lineSizeMultiplier": 0.5,
+  "collapse-forces": true,
+  "centerStrength": 0.5,
+  "repelStrength": 12,
+  "linkStrength": 1,
+  "linkDistance": 120,
+  "scale": 0.3,
+  "close": true
+}
